@@ -33,3 +33,7 @@ DATENSCHUTZ
 
 UPDATES
 Wenn du eine neue Version von mir bekommst, lade die Dateien erneut hoch (bestehende überschreiben). Beim nächsten Öffnen kann es einmal nötig sein, die App zweimal zu starten, bis die neue Version aktiv ist.
+
+NEU: BUCH-SCANNER (Android/Chrome)
+In der Bücherliste gibt es über dem + einen Scan-Button. Strichcode (ISBN) auf der Rückseite vor die Kamera halten, die App holt Titel, Autor, Seitenzahl, Genre und Cover aus Google Books bzw. Open Library. Alternativ die ISBN von Hand eingeben. Dafür braucht die App Internet und die Erlaubnis für die Kamera.
+Danach prüfst du die Angaben und speicherst das Buch.
